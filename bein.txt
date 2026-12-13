@@ -1,3 +1,6 @@
 @@||hodor.canalplus.pro^$important
 @@||bran-media.canalplus.pro^$important
 @@||thumb.canalplus.pro^$important
+@@||static.canal-plus.net^$important
+@@||secure-webtv-static.canal-plus.com^$important
+@@||canalplus-cdn.net^$important
