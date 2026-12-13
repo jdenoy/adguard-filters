@@ -1,0 +1,5 @@
+!France TV
+@@||lma.npaw.com^$important
+!TF1
+@@||smart-tv.tf1.fr^$important
+@@||smart-tv-tizen.prod.p.tf1.fr^$important
